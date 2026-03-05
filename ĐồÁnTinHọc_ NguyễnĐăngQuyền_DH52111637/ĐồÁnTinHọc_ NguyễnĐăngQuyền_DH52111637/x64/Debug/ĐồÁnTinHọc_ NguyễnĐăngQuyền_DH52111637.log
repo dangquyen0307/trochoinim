@@ -1,0 +1,3 @@
+﻿  caidat.cpp
+D:\Đồ án tin học\ĐồÁnTinHọc_ NguyễnĐăngQuyền_DH52111637\ĐồÁnTinHọc_ NguyễnĐăngQuyền_DH52111637\caidat.cpp(218,15): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+  ĐồÁnTinHọc_ NguyễnĐăngQuyền_DH52111637.vcxproj -> D:\Đồ án tin học\ĐồÁnTinHọc_ NguyễnĐăngQuyền_DH52111637\x64\Debug\ĐồÁnTinHọc_ NguyễnĐăngQuyền_DH52111637.exe
